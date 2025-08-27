@@ -1,0 +1,117 @@
+[{
+  "_id": {
+    "$oid": "68a754919cdb0a2389b881f5"
+  },
+  "nombre": "rapidos y furiosos",
+  "genero": "accion",
+  "año": {
+    "$numberLong": "2001"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a754ef9cdb0a2389b881f7"
+  },
+  "nombre": "mision imposible",
+  "genero": "accion",
+  "año": {
+    "$numberLong": "1996"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a755169cdb0a2389b881f9"
+  },
+  "nombre": "uncharted",
+  "genero": "aventura",
+  "año": {
+    "$numberLong": "2022"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a755289cdb0a2389b881fb"
+  },
+  "nombre": "indiana jones",
+  "genero": "aventura",
+  "año": {
+    "$numberLong": "1981"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a755409cdb0a2389b881fd"
+  },
+  "nombre": "avengers",
+  "genero": "accion",
+  "año": {
+    "$numberLong": "2012"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a755589cdb0a2389b881ff"
+  },
+  "nombre": "piratas del caribe",
+  "genero": "aventura",
+  "año": {
+    "$numberLong": "2003"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a7557a9cdb0a2389b88201"
+  },
+  "nombre": "que paso ayer",
+  "genero": "comedia",
+  "año": {
+    "$numberLong": "2009"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a755979cdb0a2389b88203"
+  },
+  "nombre": "son como niños",
+  "genero": "comedia",
+  "año": {
+    "$numberLong": "2010"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a755ab9cdb0a2389b88205"
+  },
+  "nombre": "mi pobre angelito",
+  "genero": "comedia",
+  "año": {
+    "$numberLong": "1990"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a755c79cdb0a2389b88207"
+  },
+  "nombre": "el conjuro",
+  "genero": "terror",
+  "año": {
+    "$numberLong": "2013"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a755d79cdb0a2389b88209"
+  },
+  "nombre": "it",
+  "genero": "terror"
+},
+{
+  "_id": {
+    "$oid": "68a755ee9cdb0a2389b8820b"
+  },
+  "nombre": "actividad paranormal",
+  "genero": "terror",
+  "año": {
+    "$numberLong": "2007"
+  }
+}]
